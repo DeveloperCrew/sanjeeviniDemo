@@ -1,5 +1,5 @@
 {
-  "name": "sanjeevani-clinic",
+  "name": "sanjeevani",
   "private": true,
   "scripts": {
     "dev": "next dev",
