@@ -12,14 +12,18 @@ Use Node.js 24 and npm. Run `npm ci` and then `npm run dev`. Open the local URL 
 
 ## Edit the site
 
-- `app/content.ts` holds the English, Marathi and Hindi text, the rates and the treatment-to-rate mapping.
-- `app/clinic.tsx` handles language, rate lookup and the active dialog. The main website always uses the prices in `app/content.ts`.
-- `app/ui.tsx`, `app/care.tsx`, `app/visit.tsx` and `app/dialogs.tsx` contain the page components.
+- `app/page.tsx` reads the requested language. `app/_components/clinic-home.tsx` sets the order of the sections.
+- `app/_components/` contains the sections, dialogs and shared controls.
+- `app/_data/locales/` contains the English, Marathi and Hindi text, including doctor profiles.
+- `app/_data/rates.ts` holds prices and multilingual rate descriptions. Each treatment in `app/_data/services.ts` links to its rates, doctor and image.
+- `app/_data/clinic.ts` sets the map destination, doctor photos and consultation types.
+- `app/_lib/` handles clinic time, language preferences and shared booking state.
+- `app/globals.css` sets the stylesheet order. Shared styles live in `app/_styles/base.css` alongside the section stylesheets.
 - `public/images` and `public/fonts` contain locally served assets.
 
 Open `/?lang=mr`, `/?lang=hi` or `/?lang=en` to choose a language. The pharmacy licence at `/#licence` is an illustrative sample.
 
-The [clinic editor](clinic-editor/README.md) runs as an independent Next.js project on port 3011. Its demo changes stay separate from this site.
+The standalone clinic editor is a separate project, excluded from this repository.
 
 ## Demo limitations
 
