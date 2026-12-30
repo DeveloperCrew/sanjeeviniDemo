@@ -1,0 +1,36 @@
+# Dependencies and Next.js build output
+node_modules/
+.next/
+/out/
+/build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.vercel/
+
+# Tests, screenshots and logs
+.qa/
+coverage/
+playwright-report/
+test-results/
+*.log
+
+# Local tools and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+
+# Standalone clinic editor, kept outside the website release
+/clinic-editor/
+/clinic-editor.zip
+
